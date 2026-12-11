@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://pulindgadhia.dev"><strong>Portfolio</strong></a> ·
-  <a href="Assets/Resume/Pulind_CV.pdf">Résumé (PDF)</a> ·
+  <a href="Assets/Resume/Pulind_CV.pdf">Resume (PDF)</a> ·
   <a href="https://github.com/PulindGadhia">GitHub</a> ·
   <a href="https://www.linkedin.com/in/pulind-gadhia-00aab1327">LinkedIn</a>
 </p>
